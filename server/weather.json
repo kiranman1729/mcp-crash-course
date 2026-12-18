@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "/Users/badeupendra/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/badeupendra/kiran/kiran/mcp/mcp",
+        "run",
+        "--frozen",
+        "mcp",
+        "run",
+        "server/weather.py"
+      ]
+    }
+  }
+}
